@@ -1,1 +1,1 @@
-Welcome to the teeworlds wiki!
+The "Teeworlds Documentation":http://www.teeworlds.com/?page=docs can be found on www.teeworlds.com
